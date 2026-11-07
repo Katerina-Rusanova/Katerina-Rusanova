@@ -12,3 +12,5 @@ Here are some ideas to get you started:
 <!--
 - ⚡ Fun fact: I'm rekindling the thrill of software development with each AI agent I build.
 -->
+
+Demo available at: [Applied-AI-Labs](https://katerina-rusanova.github.io/Applied-AI-Labs/)
