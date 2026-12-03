@@ -7,7 +7,7 @@ Here are some ideas to get you started:
 -->
 
 - 🔭 I built customised reporting and assistant tools.
-- 💬 Demo available at: [Applied-AI-Labs](https://katerina-rusanova.github.io/Applied-AI-Labs/)
+- Demo available at: [Applied-AI-Labs](https://katerina-rusanova.github.io/Applied-AI-Labs/)
 <!--
 - ⚡ Fun fact: I'm rekindling the thrill of software development with each AI agent I build.
 -->
