@@ -6,7 +6,8 @@
 Here are some ideas to get you started:
 -->
 
-- 🔭 I built practical AI reporting and assistant tools designed to improve operational efficiency and support data-driven decisions. Demo available at: [Applied-AI-Labs](https://katerina-rusanova.github.io/Applied-AI-Labs/)
+- 🔭 I built practical AI reporting and assistant tools designed to improve operational efficiency and support data-driven decisions.
+- ⚡ Demo available at: [Applied-AI-Labs](https://katerina-rusanova.github.io/Applied-AI-Labs/)
 <!--
 - ⚡ Fun fact: I'm rekindling the thrill of software development with each AI agent I build.
 -->
